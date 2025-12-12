@@ -1,16 +1,16 @@
 NAME = PhoneBook
 
 CPP = c++
-CPPFLAGS = -Wall -Wextra -Werror
-SRCS = PhoneBook.cpp
+CPPFLAGS = -Wall -Wextra -Werror std=c++98
+SRCS = PhoneBook.cpp main.cpp Contact.cpp
 OBJS = $(SRCS:.cpp=.o)
-
+HEADERS = Contact.hpp PhoneBook.hpp
 all: $(NAME)
 
 $(NAME): $(OBJS)
 	$(CPP) $(CPPFLAGS) $(OBJS) -o $(NAME)
 
-%.o: %.cpp 
+%.o: %.cpp $(HEADERS)
 	$(CPP) $(CPPFLAGS) -c $< -o $@
 
 clean:

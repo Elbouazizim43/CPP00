@@ -16,7 +16,7 @@ void PhoneBook::print_header()
     curr_contact = (curr_contact + 1) % 8;
     if (tot_contact < 8)
         tot_contact++;
-    std::cout << "THE CONTACT HAS BEEN ADDED SUCCESSFULLY" << std::endl;  
+    std::cout << "\nTHE CONTACT HAS BEEN ADDED SUCCESSFULLY\n" << std::endl;  
  }
 
 void PhoneBook::Display_contact()
@@ -59,7 +59,12 @@ void PhoneBook::Display_index()
     while (true)
     {
         std::cout<< "select the index please between 1 & " << tot_contact <<std::endl;
-        if (!std::getline(std::cin,s) || s.empty())
+        if (!std::getline(std::cin,s))
+        {
+            std::cout <<"have a good day"<<std::endl;
+            exit(0);
+        }
+        if (s.empty())
             continue;
         if (s.size() == 1 && s[0] >= '1' && s[0] <='8')
         {
@@ -69,7 +74,7 @@ void PhoneBook::Display_index()
         }
         std::cout << "Invalid index" <<std::endl;
     }
-    std::cout<< "  Contact  " << i << " Information " <<std::endl;
+    std::cout<< "  \nContact  " << i << " Information \n" <<std::endl;
     std::cout << "FirstName :" << n_contact[i -1].GetFN()<<std::endl;
     std::cout << "LastName :" << n_contact[i -1].GetLN()<<std::endl;
     std::cout << "NickName:" << n_contact[i -1].GetNN()<<std::endl;

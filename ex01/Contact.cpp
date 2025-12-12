@@ -81,6 +81,8 @@ void Contact::SetContact(void)
             std::cout << "have a good Day"<< std::endl;
             exit(0);
         }
+        input.erase(0,input.find_first_not_of(" \t\n\r\f\v"));
+        input.erase(input.find_last_not_of(" \t\n\r\f\v") +1);
         if (input.empty())
         {
             std::cout<< "last name connot be empty " <<std::endl;
@@ -126,6 +128,8 @@ void Contact::SetContact(void)
             std::cout << "have a good Day"<< std::endl;
             exit(0);
         }
+        input.erase(0,input.find_first_not_of(" \t\n\r\f\v"));
+        input.erase(input.find_last_not_of(" \t\n\r\f\v") +1);
         if (input.empty())
         {
             std::cout<< "Nickname connot be empty " <<std::endl;
@@ -171,6 +175,8 @@ void Contact::SetContact(void)
             std::cout << "have a good Day"<< std::endl;
             exit(0);
         }
+        input.erase(0,input.find_first_not_of(" \t\n\r\f\v"));
+        input.erase(input.find_last_not_of(" \t\n\r\f\v") +1);
         if (input.empty())
         {
             std::cout<< "phone number  connot be empty " <<std::endl;
@@ -216,6 +222,8 @@ void Contact::SetContact(void)
             std::cout << "have a good Day"<< std::endl;
             exit(0);
         }
+        input.erase(0,input.find_first_not_of(" \t\n\r\f\v"));
+        input.erase(input.find_last_not_of(" \t\n\r\f\v") +1);
         if (input.empty())
         {
             std::cout<< "Darkest secret connot be empty " <<std::endl;
